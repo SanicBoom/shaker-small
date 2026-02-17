@@ -1,0 +1,24 @@
+{
+  "name": "shaker-small",
+  "version": "1.0.0",
+  "license": "CC0-1.0",
+  "attribution": "Samples from VCSL (https://github.com/sgossner/VCSL)",
+  "samples": {
+    "shaker_roll_fast_rr1": "Mid_Shaker_Roll_Fast_rr1.wav",
+    "shaker_roll_fast_rr2": "Mid_Shaker_Roll_Fast_rr2.wav",
+    "shaker_slap_rr1": "Mid_Shaker_Slap_rr1.wav",
+    "shaker_slap_rr2": "Mid_Shaker_Slap_rr2.wav",
+    "shakerdouble_down_rr1": "Mid_ShakerDouble_Down_rr1.wav",
+    "shakerdouble_down_rr2": "Mid_ShakerDouble_Down_rr2.wav",
+    "shakerdouble_up_rr1": "Mid_ShakerDouble_Up_rr1.wav",
+    "shakerdouble_up_rr2": "Mid_ShakerDouble_Up_rr2.wav",
+    "shakerhighfaster_down_rr1": "Mid_ShakerHighFaster_Down_rr1.wav",
+    "shakerhighfaster_down_rr2": "Mid_ShakerHighFaster_Down_rr2.wav",
+    "shakerhighfaster_up_rr1": "Mid_ShakerHighFaster_Up_rr1.wav",
+    "shakerhighfaster_up_rr2": "Mid_ShakerHighFaster_Up_rr2.wav",
+    "shakerlowfaster_down_rr1": "Mid_ShakerLowFaster_Down_rr1.wav",
+    "shakerlowfaster_down_rr2": "Mid_ShakerLowFaster_Down_rr2.wav",
+    "shakerlowfaster_up_rr1": "Mid_ShakerLowFaster_Up_rr1.wav",
+    "shakerlowfaster_up_rr2": "Mid_ShakerLowFaster_Up_rr2.wav"
+  }
+}
